@@ -1,0 +1,9 @@
+venv/
+dist/
+build/
+__pycache__/
+*.pyc
+database/
+exports/
+*_backup.py
+*.spec
